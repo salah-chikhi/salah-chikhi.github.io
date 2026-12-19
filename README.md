@@ -1,6 +1,6 @@
 # salah-chikhi.github.io
 
-Personal academic website of Salah Chikhi, served by GitHub Pages at
+Personal academic website of Salah R. Chikhi, served by GitHub Pages at
 <https://salah-chikhi.github.io/>.
 
 Plain static HTML and CSS, no build step:
